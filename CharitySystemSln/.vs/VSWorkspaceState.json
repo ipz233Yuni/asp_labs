@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\CharitySystem",
+    "\\CharitySystem\\Models",
+    "\\CharitySystem\\Views",
+    "\\CharitySystem\\Views\\Event",
+    "\\CharitySystem\\Views\\Home",
+    "\\CharitySystem\\Views\\Shared",
+    "\\CharitySystem\\Views\\Shared\\Components",
+    "\\CharitySystem\\Views\\Shared\\Components\\NavigationMenu",
+    "\\CharitySystem\\Views\\User"
+  ],
+  "SelectedNode": "\\CharitySystem\\Program.cs",
+  "PreviewInSolutionExplorer": false
+}
